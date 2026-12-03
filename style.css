@@ -1,0 +1,298 @@
+:root {
+  --ink: #25332c;
+  --muted: #64716a;
+  --paper: #fbfaf6;
+  --green: #315b46;
+  --green-dark: #234332;
+  --orange: #d18a4a;
+  --line: #e6e3da;
+  --white: #fff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--green);
+}
+
+a:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 4px;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 18px max(6vw, 20px);
+  background: var(--white);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  color: var(--green-dark);
+  font-size: 1.2rem;
+  font-weight: 800;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
+nav a {
+  color: var(--muted);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  color: var(--green-dark);
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.hero {
+  padding: 100px max(8vw, 24px);
+  color: var(--white);
+  background:
+    radial-gradient(ellipse at 80% 20%, #d18a4a88, transparent 35%),
+    linear-gradient(130deg, #234332, #52775a);
+}
+
+.hero h1 {
+  max-width: 760px;
+  margin: 8px 0;
+  font-size: clamp(2.4rem, 7vw, 5rem);
+  line-height: 1.15;
+}
+
+.hero p {
+  max-width: 620px;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--orange);
+  font-size: 0.82rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #ffd29e;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 11px 18px;
+  color: var(--green-dark);
+  background: #fff;
+  border-radius: 8px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: #f4e7d7;
+}
+
+.page-banner {
+  padding: 64px max(8vw, 24px);
+  background: #edf1e9;
+}
+
+.page-banner h1 {
+  margin: 8px 0;
+  color: var(--green-dark);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.page-banner p:last-child {
+  max-width: 650px;
+  color: var(--muted);
+}
+
+.section {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 58px 24px;
+}
+
+.section > h2 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 1.8rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.card {
+  overflow: hidden;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.card-art {
+  display: grid;
+  min-height: 150px;
+  place-items: center;
+  padding: 20px;
+  color: var(--white);
+  background: linear-gradient(135deg, #315b46, #78966b);
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-align: center;
+}
+
+.art-culture,
+.art-market {
+  background: linear-gradient(135deg, #9a6337, #d8a25f);
+}
+
+.art-food,
+.art-ceramic {
+  background: linear-gradient(135deg, #795142, #c27d57);
+}
+
+.art-nature {
+  background: linear-gradient(135deg, #286859, #7cae83);
+}
+
+.art-city {
+  background: linear-gradient(135deg, #53676a, #9da98c);
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.card-content h2,
+.card-content h3 {
+  margin: 0 0 8px;
+}
+
+.card-content p {
+  margin: 0 0 12px;
+  color: var(--muted);
+}
+
+.card-content a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.card-content a:hover {
+  text-decoration: underline;
+}
+
+.note {
+  max-width: 1132px;
+  margin-bottom: 36px;
+  padding: 28px;
+  background: #f0eee5;
+  border-radius: 14px;
+}
+
+.note h2 {
+  margin-top: 0;
+}
+
+.note p,
+.note ul {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.story-list {
+  display: grid;
+  gap: 18px;
+}
+
+.story {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.story-number {
+  color: var(--orange);
+  font-size: 1.7rem;
+  font-weight: 800;
+}
+
+.story h2 {
+  margin: 0 0 6px;
+}
+
+.story p {
+  max-width: 800px;
+  margin: 0;
+  color: var(--muted);
+}
+
+.site-footer {
+  padding: 24px;
+  color: #e8eee9;
+  background: var(--green-dark);
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav {
+    gap: 8px 14px;
+  }
+
+  .hero {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story {
+    grid-template-columns: 48px 1fr;
+    gap: 12px;
+  }
+}
