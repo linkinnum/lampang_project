@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="รายชื่ออำเภอทั้ง 13 อำเภอในจังหวัดลำปาง">
+  <title>ลำปางบ้านเรา | อำเภอในจังหวัด</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">ลำปางบ้านเรา</a>
+    <nav aria-label="เมนูหลัก">
+      <a href="index.html">หน้าแรก</a>
+      <a href="history.html">ประวัติจังหวัด</a>
+      <a href="districts.html" aria-current="page">อำเภอในจังหวัด</a>
+      <a href="places.html">สถานที่เที่ยว</a>
+      <a href="culture.html">วัฒนธรรม</a>
+      <a href="food.html">อาหารและของฝาก</a>
+      <a href="travel.html">การเดินทาง</a>
+      <a href="agencies.html">หน่วยงานราชการ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <p class="eyebrow">Districts of Lampang</p>
+      <h1>อำเภอในจังหวัดลำปาง</h1>
+      <p>รายชื่ออำเภอทั้ง 13 แห่งในจังหวัด</p>
+    </section>
+
+  <section class="section">
+  <div id="district-list" class="district-grid"></div>
+  <p class="source-note">
+    ตรวจสอบรายชื่อตำบลและข้อมูลแต่ละพื้นที่กับแหล่งข้อมูลทางการก่อนเผยแพร่
+  </p>
+  </section>
+
+<script src="data_districts.js"></script>
+
+<script>
+
+  const container = document.querySelector("#district-list");
+
+  const districts = window.LAMPANG_DISTRICTS || [];
+
+
+  districts.forEach((district) => {
+
+    const card = document.createElement("article");
+
+    card.className = "district-card";
+
+
+    const heading = document.createElement("h2");
+
+    heading.textContent = `อำเภอ${district.aname}`;
+
+
+    const list = document.createElement("ul");
+
+
+    (district.subdistricts || []).forEach((subdistrict) => {
+
+      const item = document.createElement("li");
+
+      const link = document.createElement("a");
+
+
+      const params = new URLSearchParams({
+
+        tcode: subdistrict.tcode
+
+      });
+
+
+      link.href = `subdistrict.html?${params.toString()}`;
+
+      link.textContent = `ตำบล${subdistrict.tname}`;
+
+
+      item.append(link);
+
+      list.append(item);
+
+    });
+
+
+    card.append(heading, list);
+
+    container.append(card);
+
+  });
+
+</script>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง</p>
+  </footer>
+</body>
+</html>
