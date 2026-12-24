@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ช่องทางค้นหาหน่วยงานราชการในจังหวัดลำปาง">
+  <meta name="description" content="ช่องทางค้นหาหน่วยงานราชการในจังหวัดลำปาง แยกตามทั้ง 13 อำเภอ">
   <title>ลำปางบ้านเรา | หน่วยงานราชการ</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -26,16 +26,24 @@
     <section class="page-banner">
       <p class="eyebrow">Government services</p>
       <h1>หน่วยงานราชการในจังหวัด</h1>
-      <p>ช่องทางเริ่มต้นสำหรับค้นหาข้อมูลหน่วยงานและบริการภาครัฐ</p>
+      <p>ช่องทางเริ่มต้นสำหรับค้นหาข้อมูลหน่วยงานและบริการภาครัฐ แยกตามทั้ง 13 อำเภอของจังหวัดลำปาง</p>
     </section>
 
     <section class="section">
+      <div class="hotline-bar" aria-label="สายด่วนฉุกเฉิน">
+        <strong>สายด่วนฉุกเฉิน:</strong>
+        <a class="hotline-pill" href="tel:191">🚓 เหตุด่วนเหตุร้าย 191</a>
+        <a class="hotline-pill" href="tel:1669">🚑 การแพทย์ฉุกเฉิน 1669</a>
+        <a class="hotline-pill" href="tel:199">🚒 ดับเพลิงและกู้ภัย 199</a>
+        <a class="hotline-pill" href="tel:1567">🏛️ ศูนย์ดำรงธรรม 1567</a>
+      </div>
+
       <div class="card-grid">
         <article class="card">
           <div class="card-content">
             <h2>เว็บไซต์จังหวัดลำปาง</h2>
             <p>ติดตามข้อมูลข่าวสารและบริการจากหน่วยงานระดับจังหวัด</p>
-            <a href="[lampang](https://lampang.go.th/menu_lamp1.php)"
+            <a href="https://lampang.go.th/menu_lamp1.php"
                target="_blank" rel="noopener noreferrer">
               ไปยังเว็บไซต์จังหวัด →
             </a>
@@ -45,8 +53,8 @@
         <article class="card">
           <div class="card-content">
             <h2>สำนักงานท้องถิ่น</h2>
-            <p>เพิ่มลิงก์เว็บไซต์เทศบาลหรือองค์กรปกครองส่วนท้องถิ่นที่ต้องการแนะนำ</p>
-            <a href="[lp-pao](https://www.lp-pao.go.th/)"
+            <p>ติดต่อสอบถามและติดตามข่าวสารจากองค์การบริหารส่วนจังหวัดลำปาง</p>
+            <a href="https://www.lp-pao.go.th/"
                target="_blank" rel="noopener noreferrer">
               องค์การบริหารส่วนจังหวัดลำปาง →
             </a>
@@ -56,14 +64,41 @@
         <article class="card">
           <div class="card-content">
             <h2>หน่วยงานระดับอำเภอ</h2>
-            <p>เพิ่มข้อมูลที่อยู่ เบอร์โทรศัพท์ และเว็บไซต์ของที่ว่าการอำเภอ โดยตรวจสอบจากแหล่งทางการ</p>
+            <p>เลือกดูรายชื่อโรงพยาบาล สถานีตำรวจ และองค์กรปกครองส่วนท้องถิ่นแยกตามอำเภอได้ด้านล่าง</p>
+            <a href="#district-directory">ไปที่รายชื่อทั้ง 13 อำเภอ ↓</a>
           </div>
         </article>
       </div>
 
+      <div id="district-directory" class="directory-section">
+        <div class="directory-header">
+          <p class="eyebrow">Directory by district</p>
+          <h2>รายชื่อหน่วยงานแยกตามอำเภอ (13 อำเภอ)</h2>
+          <p>เลือกอำเภอ ประเภทหน่วยงาน หรือพิมพ์คำค้นหาเพื่อดูข้อมูลการติดต่อได้ทันที</p>
+        </div>
+
+        <div class="filter-bar">
+          <select id="districtSelect" aria-label="เลือกอำเภอ">
+            <option value="all">ทุกอำเภอ (13 อำเภอ)</option>
+          </select>
+
+          <select id="typeSelect" aria-label="เลือกประเภทหน่วยงาน">
+            <option value="all">ทุกประเภทหน่วยงาน</option>
+            <option value="โรงพยาบาล">โรงพยาบาล</option>
+            <option value="สถานีตำรวจ">สถานีตำรวจ</option>
+            <option value="ท้องถิ่น">เทศบาล / อบต.</option>
+          </select>
+
+          <input type="text" id="searchInput" aria-label="ค้นหาหน่วยงาน"
+                 placeholder="ค้นหาชื่อหน่วยงาน เช่น รพ., สภ., อบต., เทศบาล...">
+        </div>
+
+        <div id="agencyList" class="agency-grid"></div>
+      </div>
+
       <aside class="note">
         <h2>ตรวจสอบข้อมูลก่อนเผยแพร่</h2>
-        <p>ที่อยู่ เบอร์โทรศัพท์ และเวลาทำการอาจเปลี่ยนแปลงได้ ควรตรวจสอบกับเว็บไซต์หรือหน่วยงานโดยตรงก่อนนำมาใส่ในเว็บ</p>
+        <p>ที่อยู่ เบอร์โทรศัพท์ และเวลาทำการอาจเปลี่ยนแปลงได้ ควรตรวจสอบกับเว็บไซต์หรือหน่วยงานโดยตรงก่อนเดินทางหรือติดต่อราชการ</p>
       </aside>
     </section>
   </main>
@@ -71,5 +106,9 @@
   <footer class="site-footer">
     <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง</p>
   </footer>
+
+  <!-- โหลดไฟล์ข้อมูลก่อน แล้วค่อยโหลดไฟล์โค้ดแสดงผล -->
+  <script src="agencies-data.js"></script>
+  <script src="agencies.js"></script>
 </body>
 </html>

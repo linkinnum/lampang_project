@@ -481,3 +481,195 @@ nav a[aria-current="page"] {
     max-height: 260px;
   }
 }
+
+/* === หน้าหน่วยงานราชการ (agencies.html) === */
+.hotline-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 32px;
+  padding: 16px 20px;
+  background: #edf1e9;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--green);
+  border-radius: 12px;
+  align-items: center;
+}
+
+.hotline-bar strong {
+  color: var(--green-dark);
+  margin-right: 6px;
+}
+
+.hotline-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 12px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.hotline-pill:hover {
+  border-color: var(--orange);
+  background: #fdf8f2;
+}
+
+.directory-section {
+  margin-top: 48px;
+  margin-bottom: 40px;
+}
+
+.directory-header {
+  margin-bottom: 20px;
+}
+
+.directory-header h2 {
+  margin: 6px 0 8px;
+  color: var(--green-dark);
+  font-size: 1.8rem;
+}
+
+.directory-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.filter-bar select,
+.filter-bar input {
+  padding: 11px 14px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.filter-bar select:focus,
+.filter-bar input:focus {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+  border-color: var(--orange);
+}
+
+.filter-bar input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.agency-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+.agency-district-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--green);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.agency-district-card h3 {
+  margin: 0 0 14px;
+  color: var(--green-dark);
+  font-size: 1.25rem;
+}
+
+.agency-item {
+  padding: 10px 0;
+  border-top: 1px dashed var(--line);
+}
+
+.agency-item:first-of-type {
+  border-top: none;
+  padding-top: 0;
+}
+
+.agency-badge {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.badge-hospital {
+  background: #e6f2ec;
+  color: var(--green-dark);
+}
+
+.badge-police {
+  background: #f8ece0;
+  color: #9a551c;
+}
+
+.badge-local {
+  background: #f0eee5;
+  color: var(--ink);
+}
+
+.agency-name {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.agency-meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.agency-phone {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--green);
+  text-decoration: none;
+}
+
+.agency-phone:hover {
+  text-decoration: underline;
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 36px 20px;
+  background: var(--white);
+  border: 1px dashed var(--line);
+  border-radius: 14px;
+  color: var(--muted);
+}
+
+.note {
+  margin-top: 36px;
+}
+
+@media (max-width: 600px) {
+  .filter-bar select,
+  .filter-bar input {
+    width: 100%;
+  }
+
+  .agency-grid {
+    grid-template-columns: 1fr;
+  }
+}
