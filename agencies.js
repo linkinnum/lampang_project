@@ -20,6 +20,13 @@ document.addEventListener("DOMContentLoaded", () => {
     return "badge-local";
   }
 
+  function getMapUrl(agencyName, districtName) {
+    // กรณีมีหลายหน่วยงานคั่นด้วย "/" ให้ใช้ชื่อแรกในการค้นหาแผนที่เพื่อความแม่นยำ
+    const primaryName = agencyName.split("/")[0].trim();
+    const query = encodeURIComponent(`${primaryName} ${districtName} ลำปาง`);
+    return `https://www.google.com/maps/search/?api=1&query=${query}`;
+  }
+
   function renderAgencies() {
     const selectedDistrict = districtSelect.value;
     const selectedType = typeSelect.value;
@@ -53,7 +60,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 <span class="agency-badge ${getBadgeClass(item.type)}">${item.type}</span>
                 <div class="agency-name">${item.name}</div>
                 <div class="agency-meta">📍 ${item.address}</div>
-                ${item.phone !== "-" ? `<a class="agency-phone" href="tel:${item.phone.replace(/[^0-9]/g, "")}">📞 ${item.phone}</a>` : ""}
+                <div class="agency-actions">
+                  ${item.phone !== "-" ? `<a class="agency-phone" href="tel:${item.phone.replace(/[^0-9]/g, "")}">📞 ${item.phone}</a>` : ""}
+                  <a class="agency-map-btn" href="${getMapUrl(item.name, d.district)}" target="_blank" rel="noopener noreferrer">🗺️ เปิดแผนที่</a>
+                </div>
               </div>
             `).join("")}
           `;

@@ -673,3 +673,32 @@ nav a[aria-current="page"] {
     grid-template-columns: 1fr;
   }
 }
+
+.agency-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 8px;
+}
+
+.agency-map-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--orange);
+  background: #fdf8f2;
+  border: 1px solid var(--orange);
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.agency-map-btn:hover {
+  background: var(--orange);
+  color: var(--white);
+}
+
