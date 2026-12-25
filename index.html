@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="คู่มือแนะนำจังหวัดลำปาง สถานที่ท่องเที่ยว วัฒนธรรม และอาหารท้องถิ่น">
+  <meta name="description" content="คู่มือแนะนำจังหวัดลำปาง สถานที่ท่องเที่ยว วัฒนธรรม อาหารท้องถิ่น การเดินทาง และหน่วยงานราชการ">
   <title>ลำปางบ้านเรา | หน้าแรก</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -11,65 +11,190 @@
   <header class="site-header">
     <a class="brand" href="index.html">ลำปางบ้านเรา</a>
     <nav aria-label="เมนูหลัก">
-  <a href="index.html">หน้าแรก</a>
-  <a href="history.html">ประวัติจังหวัด</a>
-  <a href="districts.html">อำเภอในจังหวัด</a>
-  <a href="places.html">สถานที่เที่ยว</a>
-  <a href="culture.html">วัฒนธรรม</a>
-  <a href="food.html">อาหารและของฝาก</a>
-  <a href="travel.html">การเดินทาง</a>
-  <a href="agencies.html">หน่วยงานราชการ</a>
-</nav>
+      <a href="index.html" aria-current="page">หน้าแรก</a>
+      <a href="history.html">ประวัติจังหวัด</a>
+      <a href="districts.html">อำเภอในจังหวัด</a>
+      <a href="places.html">สถานที่เที่ยว</a>
+      <a href="culture.html">วัฒนธรรม</a>
+      <a href="food.html">อาหารและของฝาก</a>
+      <a href="travel.html">การเดินทาง</a>
+      <a href="agencies.html">หน่วยงานราชการ</a>
+    </nav>
   </header>
 
   <main>
-    <section class="hero">
-      <p class="eyebrow">ยินดีต้อนรับสู่ภาคเหนือ</p>
-      <h1>ลำปาง เมืองเล็กที่มีเรื่องราว</h1>
-      <p>ชวนรู้จักเมืองรถม้า วัดเก่าแก่ งานหัตถกรรม และวิถีชีวิตที่น่าค้นหา</p>
-      <a class="button" href="places.html">เริ่มสำรวจลำปาง</a>
+    <!-- Hero Banner -->
+    <section class="hero home-hero">
+      <div class="home-hero-inner">
+        <p class="eyebrow">ยินดีต้อนรับสู่เมืองเขลางค์นคร</p>
+        <h1>ลำปาง เมืองเล็กที่มีเรื่องราว</h1>
+        <p class="home-hero-lead">
+          ชวนสัมผัสเสน่ห์เมืองรถม้าแห่งเดียวในไทย วัดเก่าแก่คู่ล้านนา งานเซรามิกลือชื่อ ธรรมชาติแสนสงบ และวิถีชีวิตที่ยังคงความอบอุ่น
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="places.html">เริ่มสำรวจสถานที่เที่ยว →</a>
+          <a class="button-outline" href="travel.html">วางแผนการเดินทาง</a>
+        </div>
+
+        <div class="hero-stats" aria-label="ข้อมูลโดยย่อของจังหวัดลำปาง">
+          <div class="stat-item">
+            <strong>13 อำเภอ</strong>
+            <span>ครอบคลุมทั่วจังหวัด</span>
+          </div>
+          <div class="stat-item">
+            <strong>เมืองรถม้า</strong>
+            <span>เอกลักษณ์แห่งเดียวในไทย</span>
+          </div>
+          <div class="stat-item">
+            <strong>~600 กม.</strong>
+            <span>จากกรุงเทพฯ เดินทางสะดวก</span>
+          </div>
+          <div class="stat-item">
+            <strong>1,300+ ปี</strong>
+            <span>ประวัติศาสตร์เขลางค์นคร</span>
+          </div>
+        </div>
+      </div>
     </section>
 
+    <!-- คำขวัญจังหวัด -->
+    <section class="section motto-section">
+      <blockquote class="motto-box">
+        <span class="motto-label">คำขวัญจังหวัดลำปาง</span>
+        <p>“ถ่านหินลือชา รถม้าลือลั่น เครื่องปั้นลือนาม งามพระธาตุลือไกล ฝึกช้างใช้ลือโลก”</p>
+      </blockquote>
+    </section>
+
+    <!-- หมวดหมู่หลัก -->
     <section class="section">
-      <h2>เลือกดูตามหมวด</h2>
+      <div class="section-head">
+        <p class="eyebrow">Explore Lampang</p>
+        <h2>เลือกดูตามหมวดหมู่ยอดนิยม</h2>
+      </div>
+
       <div class="card-grid">
-        <article class="card">
-          <div class="card-art art-temple" aria-hidden="true">วัดและธรรมชาติ</div>
+        <article class="card home-card">
+          <div class="card-art art-temple" aria-hidden="true">
+            <span class="art-icon">🛕</span>
+            <span>วัดและธรรมชาติ</span>
+          </div>
           <div class="card-content">
             <h3>สถานที่ท่องเที่ยว</h3>
-            <p>รู้จักวัดสำคัญ แหล่งธรรมชาติ และจุดแวะเที่ยวในจังหวัด</p>
+            <p>รู้จักวัดสำคัญ แหล่งน้ำพุร้อนธรรมชาติ และจุดแวะเช็กอินห้ามพลาดทั่วทั้งจังหวัด</p>
             <a href="places.html">ดูสถานที่เที่ยว →</a>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-art art-culture" aria-hidden="true">วิถีและประเพณี</div>
+        <article class="card home-card">
+          <div class="card-art art-culture" aria-hidden="true">
+            <span class="art-icon">🐎</span>
+            <span>วิถีและประเพณี</span>
+          </div>
           <div class="card-content">
-            <h3>วัฒนธรรม</h3>
-            <p>สำรวจเสน่ห์เมืองเก่า สถาปัตยกรรม และภูมิปัญญาท้องถิ่น</p>
+            <h3>วัฒนธรรมและวิถีชีวิต</h3>
+            <p>สำรวจเสน่ห์เมืองเก่า สถาปัตยกรรมล้านนา–เมียนมา รถม้า และภูมิปัญญาท้องถิ่น</p>
             <a href="culture.html">อ่านเรื่องวัฒนธรรม →</a>
           </div>
         </article>
 
-        <article class="card">
-          <div class="card-art art-food" aria-hidden="true">รสชาติท้องถิ่น</div>
+        <article class="card home-card">
+          <div class="card-art art-food" aria-hidden="true">
+            <span class="art-icon">🍜</span>
+            <span>รสชาติท้องถิ่น</span>
+          </div>
           <div class="card-content">
             <h3>อาหารและของฝาก</h3>
-            <p>รวมแนวทางชิมอาหารเหนือและเลือกซื้อสินค้าท้องถิ่น</p>
+            <p>รวมแนวทางชิมอาหารเหนือรสต้นตำรับ ขนมพื้นบ้าน และเลือกซื้อเซรามิกชามตราไก่</p>
             <a href="food.html">ดูอาหารและของฝาก →</a>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section note">
-      <h2>ก่อนออกเดินทาง</h2>
-      <p>ตรวจสอบเวลาเปิดให้บริการ สภาพอากาศ และประกาศจากสถานที่ท่องเที่ยวก่อนเดินทาง โดยเฉพาะแหล่งธรรมชาติและพื้นที่ที่มีข้อกำหนดการเข้าชม</p>
+    <!-- ไฮไลต์ห้ามพลาด -->
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">Highlights</p>
+        <h2>4 เสน่ห์ห้ามพลาดเมื่อมาเยือนลำปาง</h2>
+      </div>
+
+      <div class="highlight-grid">
+        <div class="highlight-card">
+          <span class="highlight-num">01</span>
+          <h3>วัดพระธาตุลำปางหลวง</h3>
+          <p>วัดไม้โบราณคู่บ้านคู่เมืองและพระธาตุประจำปีเกิดปีฉลู</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-num">02</span>
+          <h3>กาดกองต้า</h3>
+          <p>ถนนคนเดินย่านการค้าเก่าแก่ริมแม่น้ำวัง พร้อมอาคารโบราณสวยงาม</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-num">03</span>
+          <h3>อุทยานแห่งชาติแจ้ซ้อน</h3>
+          <p>แช่น้ำแร่ธรรมชาติ ต้มไข่ในบ่อน้ำพุร้อน และชมน้ำตกแจ้ซ้อน</p>
+        </div>
+        <div class="highlight-card">
+          <span class="highlight-num">04</span>
+          <h3>นั่งรถม้า & ชามตราไก่</h3>
+          <p>นั่งรถม้าชมเมืองเก่าและเลือกชมงานหัตถกรรมเซรามิกขึ้นชื่อ</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ทางลัดข้อมูลสำคัญ -->
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">Useful Information</p>
+        <h2>ข้อมูลสำคัญสำหรับผู้มาเยือนและคนในพื้นที่</h2>
+      </div>
+
+      <div class="quick-links-grid">
+        <a class="quick-link-card" href="history.html">
+          <span class="ql-icon">📜</span>
+          <div>
+            <h3>ประวัติจังหวัด</h3>
+            <p>เรื่องราวความเป็นมาของเขลางค์นคร</p>
+          </div>
+        </a>
+
+        <a class="quick-link-card" href="districts.html">
+          <span class="ql-icon">🗺️</span>
+          <div>
+            <h3>อำเภอในจังหวัด</h3>
+            <p>ทำความรู้จักทั้ง 13 อำเภอของลำปาง</p>
+          </div>
+        </a>
+
+        <a class="quick-link-card" href="travel.html">
+          <span class="ql-icon">🚆</span>
+          <div>
+            <h3>การเดินทาง</h3>
+            <p>รถไฟ รถทัวร์ เครื่องบิน และเส้นทางขับรถ</p>
+          </div>
+        </a>
+
+        <a class="quick-link-card" href="agencies.html">
+          <span class="ql-icon">🏛️</span>
+          <div>
+            <h3>หน่วยงานราชการ</h3>
+            <p>ค้นหา รพ. สภ. อบต. พร้อมเบอร์โทรและแผนที่</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- หมายเหตุก่อนเดินทาง -->
+    <section class="section">
+      <aside class="note">
+        <h2>ก่อนออกเดินทาง</h2>
+        <p>ตรวจสอบเวลาเปิดให้บริการ สภาพอากาศ และประกาศจากสถานที่ท่องเที่ยวก่อนเดินทาง โดยเฉพาะแหล่งธรรมชาติและพื้นที่ที่มีข้อกำหนดการเข้าชม</p>
+      </aside>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง</p>
+    <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง • ลำปางบ้านเรา</p>
   </footer>
 </body>
 </html>
