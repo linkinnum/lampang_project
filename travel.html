@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="แนวทางวางแผนเดินทางไปจังหวัดลำปาง">
+  <meta name="description" content="คู่มือการเดินทางไปจังหวัดลำปาง ทั้งรถยนต์ส่วนตัว รถไฟ รถโดยสารประจำทาง และเครื่องบิน">
   <title>ลำปางบ้านเรา | การเดินทาง</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -25,37 +25,185 @@
   <main>
     <section class="page-banner">
       <p class="eyebrow">Getting to Lampang</p>
-      <h1>การเดินทาง</h1>
-      <p>เลือกวิธีเดินทางให้เหมาะกับเวลา งบประมาณ และจุดหมายในจังหวัด</p>
+      <h1>การเดินทางสู่จังหวัดลำปาง</h1>
+      <p>รวมข้อมูลเส้นทางขับรถ ตารางเวลารถไฟ บริษัทรถโดยสาร และเที่ยวบิน พร้อมจุดเชื่อมต่อเข้าสู่ตัวเมืองลำปาง</p>
     </section>
 
     <section class="section">
-      <div class="card-grid">
-        <article class="card">
-          <div class="card-content">
-            <h2>รถไฟ</h2>
-            <p>ตรวจสอบเส้นทาง ตารางเดินรถ และการจองตั๋วจากผู้ให้บริการก่อนออกเดินทาง</p>
-          </div>
-        </article>
+      <!-- เมนูลัดเลือกวิธีเดินทาง -->
+      <nav class="travel-quick-nav" aria-label="เลือกประเภทการเดินทาง">
+        <a class="quick-pill" href="#car">🚗 รถยนต์ส่วนตัว</a>
+        <a class="quick-pill" href="#train">🚆 รถไฟ</a>
+        <a class="quick-pill" href="#bus">🚌 รถโดยสาร</a>
+        <a class="quick-pill" href="#flight">✈️ เครื่องบิน</a>
+      </nav>
 
-        <article class="card">
-          <div class="card-content">
-            <h2>รถโดยสาร</h2>
-            <p>ตรวจสอบสถานีต้นทาง รอบรถ ค่าโดยสาร และเงื่อนไขสัมภาระกับผู้ให้บริการโดยตรง</p>
-          </div>
-        </article>
+      <!-- 1. รถยนต์ส่วนตัว -->
+      <article id="car" class="travel-block">
+        <div class="travel-block-header">
+          <p class="eyebrow">Private Car</p>
+          <h2>🚗 การเดินทางโดยรถยนต์ส่วนตัว</h2>
+        </div>
 
-        <article class="card">
-          <div class="card-content">
-            <h2>รถยนต์ส่วนตัว</h2>
-            <p>วางแผนเส้นทางและจุดพัก ตรวจสอบสภาพอากาศและสภาพถนนก่อนเดินทาง</p>
+        <div class="travel-grid-2">
+          <div class="travel-card">
+            <h3>จากกรุงเทพฯ → ลำปาง</h3>
+            <p class="travel-meta">ระยะทางประมาณ <strong>600 กม.</strong> • ใช้เวลาประมาณ <strong>7–8 ชั่วโมง</strong></p>
+            <ol class="route-steps">
+              <li>ออกจากกรุงเทพฯ ใช้ <strong>ทางหลวงหมายเลข 1 (พหลโยธิน)</strong> มุ่งหน้าบางปะอิน</li>
+              <li>เข้าสู่ <strong>ทางหลวงหมายเลข 32 (สายเอเชีย)</strong> ผ่านพระนครศรีอยุธยา อ่างทอง สิงห์บุรี และชัยนาท</li>
+              <li>เข้าสู่จังหวัด <strong>นครสวรรค์</strong> แล้วกลับเข้า <strong>ทางหลวงหมายเลข 1 (พหลโยธิน)</strong></li>
+              <li>ขับตรงผ่านจังหวัด <strong>กำแพงเพชร</strong> และ <strong>ตาก</strong> เข้าสู่เขตจังหวัดลำปางผ่าน อ.แม่พริก → อ.เถิน → อ.สบปราบ → อ.เกาะคา → ตัวเมืองลำปาง</li>
+            </ol>
+            <p class="travel-tip">💡 <strong>จุดแวะพักแนะนำ:</strong> ปั๊มน้ำมันใหญ่ช่วงบางปะอิน, นครสวรรค์, กำแพงเพชร และ ตาก</p>
           </div>
-        </article>
-      </div>
+
+          <div class="travel-card">
+            <h3>จากเชียงใหม่ → ลำปาง</h3>
+            <p class="travel-meta">ระยะทางประมาณ <strong>100 กม.</strong> • ใช้เวลาประมาณ <strong>1 ชั่วโมง 30 นาที</strong></p>
+            <ol class="route-steps">
+              <li>ออกจากตัวเมืองเชียงใหม่ ใช้ <strong>ทางหลวงหมายเลข 11 (ซุปเปอร์ไฮเวย์ เชียงใหม่–ลำปาง)</strong></li>
+              <li>ผ่านจังหวัดลำพูน (นิคมอุตสาหกรรมลำพูน – แยกดอยติ)</li>
+              <li>ขับข้าม <strong>ดอยขุนตาล</strong> (ระมัดระวังทางโค้งและทางลงเขา) ผ่านตลาดทุ่งเกวียนและ อ.ห้างฉัตร</li>
+              <li>ถึง <strong>แยกนาก่วม</strong> เลี้ยวเข้าสู่ตัวเมืองลำปางได้ทันที</li>
+            </ol>
+            <a class="agency-map-btn" href="https://www.google.com/maps/dir/Bangkok/Lampang" target="_blank" rel="noopener noreferrer">🗺️ เปิดเส้นทางใน Google Maps</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2. รถไฟ -->
+      <article id="train" class="travel-block">
+        <div class="travel-block-header">
+          <p class="eyebrow">Railway</p>
+          <h2>🚆 การเดินทางโดยรถไฟ (สายเหนือ)</h2>
+          <p>ขึ้นรถที่ <strong>สถานีกลางกรุงเทพอภิวัฒน์</strong> ลงที่ <strong>สถานีรถไฟนครลำปาง</strong> (ใช้เวลาประมาณ 8.5–11.5 ชั่วโมง)</p>
+        </div>
+
+        <div class="table-wrap">
+          <table class="travel-table">
+            <thead>
+              <tr>
+                <th>ขบวน</th>
+                <th>ประเภทรถ</th>
+                <th>ออกกรุงเทพอภิวัฒน์</th>
+                <th>ถึงนครลำปาง (โดยประมาณ)</th>
+                <th>จุดเด่น</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>ขบวน 7</strong></td>
+                <td>ด่วนพิเศษดีเซลราง</td>
+                <td>09:05 น. *(หรือ 07:30 น.)*</td>
+                <td>17:30 น. *(หรือ 15:56 น.)*</td>
+                <td>นั่งปรับอากาศ วิ่งกลางวัน เร็วที่สุด</td>
+              </tr>
+              <tr>
+                <td><strong>ขบวน 109</strong></td>
+                <td>รถเร็ว</td>
+                <td>14:15 น.</td>
+                <td>01:54 น.</td>
+                <td>ราคาประหยัด มีชั้น 2 และชั้น 3</td>
+              </tr>
+              <tr>
+                <td><strong>ขบวน 9</strong></td>
+                <td>ด่วนพิเศษ CNR (อุตราวิถี)</td>
+                <td>18:40 น.</td>
+                <td>04:57 น.</td>
+                <td>รถนอนปรับอากาศรุ่นใหม่ สะอาด สะดวกสบาย</td>
+              </tr>
+              <tr>
+                <td><strong>ขบวน 13</strong></td>
+                <td>ด่วนพิเศษ</td>
+                <td>20:05 น.</td>
+                <td>06:30 น.</td>
+                <td>รถนอนปรับอากาศ ถึงลำปางช่วงเช้าพอดี</td>
+              </tr>
+              <tr>
+                <td><strong>ขบวน 51</strong></td>
+                <td>รถด่วน</td>
+                <td>22:30 น.</td>
+                <td>09:21–09:51 น.</td>
+                <td>ออกดึก ชมวิวช่วงเช้าก่อนเข้าสถานีลำปาง</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="travel-links">
+          <a class="agency-map-btn" href="https://www.dticket.railway.co.th/" target="_blank" rel="noopener noreferrer">🎫 จองตั๋ว / เช็กเวลาล่าสุด (รฟท.)</a>
+          <a class="agency-map-btn" href="https://www.google.com/maps/search/?api=1&query=สถานีรถไฟนครลำปาง" target="_blank" rel="noopener noreferrer">🗺️ พิกัดสถานีรถไฟนครลำปาง</a>
+          <a class="agency-phone" href="tel:1690">📞 สายด่วน รฟท. 1690</a>
+        </div>
+      </article>
+
+      <!-- 3. รถโดยสารประจำทาง -->
+      <article id="bus" class="travel-block">
+        <div class="travel-block-header">
+          <p class="eyebrow">Intercity Bus</p>
+          <h2>🚌 การเดินทางโดยรถโดยสารประจำทาง (รถทัวร์)</h2>
+          <p>ขึ้นรถที่ <strong>สถานีขนส่งหมอชิต 2</strong> หรือศูนย์บริการของแต่ละบริษัท ลงที่ <strong>สถานีขนส่งผู้โดยสาร จ.ลำปาง</strong> (ใช้เวลาประมาณ 8–9.5 ชั่วโมง)</p>
+        </div>
+
+        <div class="travel-card">
+          <h3>บริษัทผู้ให้บริการเส้นทาง กรุงเทพฯ – ลำปาง</h3>
+          <div class="company-list">
+            <span class="company-chip">นครชัยแอร์ (Nakhonchai Air)</span>
+            <span class="company-chip">สมบัติทัวร์ (Sombat Tour)</span>
+            <span class="company-chip">บขส. 999 (บริษัท ขนส่ง จำกัด)</span>
+            <span class="company-chip">บางกอกบัสไลน์ (Bangkok Busline)</span>
+            <span class="company-chip">วิริยะทัวร์ (Viriya Tour)</span>
+            <span class="company-chip">พรพิริยะทัวร์</span>
+            <span class="company-chip">บุษราคัมทัวร์</span>
+            <span class="company-chip">เชิดชัยทัวร์</span>
+            <span class="company-chip">เกษมธราทัวร์</span>
+          </div>
+
+          <div class="travel-subnote">
+            <strong>เส้นทางใกล้เคียง (เชียงใหม่ – ลำปาง):</strong> สามารถนั่งรถโดยสาร <strong>Green Bus</strong> หรือ <strong>รถตู้สาย 152 (ด่วน)</strong> จาก บขส.อาเขต เชียงใหม่ มาลง บขส.ลำปาง ใช้เวลาประมาณ 1.5–2 ชั่วโมง มีรถออกตลอดวัน
+          </div>
+
+          <div class="travel-links">
+            <a class="agency-map-btn" href="https://www.google.com/maps/search/?api=1&query=สถานีขนส่งผู้โดยสารจังหวัดลำปาง" target="_blank" rel="noopener noreferrer">🗺️ พิกัด บขส.ลำปาง</a>
+            <a class="agency-phone" href="tel:1490">📞 สายด่วน บขส. 1490</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4. เครื่องบิน -->
+      <article id="flight" class="travel-block">
+        <div class="travel-block-header">
+          <p class="eyebrow">By Air</p>
+          <h2>✈️ การเดินทางโดยเครื่องบิน</h2>
+          <p>ลงที่ <strong>ท่าอากาศยานลำปาง (รหัสสนามบิน: LPT)</strong> ตั้งอยู่ ต.พระบาท อ.เมืองลำปาง ห่างจากใจกลางเมืองเพียง 10–15 นาที</p>
+        </div>
+
+        <div class="travel-grid-2">
+          <div class="travel-card">
+            <h3>เที่ยวบินตรง กรุงเทพฯ – ลำปาง</h3>
+            <ul class="travel-bullets">
+              <li><strong>สายการบินหลัก:</strong> ไทยแอร์เอเชีย (Thai AirAsia)</li>
+              <li><strong>สนามบินต้นทาง:</strong> ท่าอากาศยานดอนเมือง (DMK)</li>
+              <li><strong>ระยะเวลาบิน:</strong> ประมาณ 1 ชั่วโมง 10 นาที</li>
+              <li><strong>ความถี่โดยประมาณ:</strong> บินตรงทุกวัน วันละประมาณ 2 เที่ยวบิน (รอบเที่ยงและรอบเย็น)</li>
+            </ul>
+            <a class="agency-map-btn" href="https://www.google.com/maps/search/?api=1&query=ท่าอากาศยานลำปาง" target="_blank" rel="noopener noreferrer">🗺️ พิกัดสนามบินลำปาง (LPT)</a>
+          </div>
+
+          <div class="travel-card">
+            <h3>ทางเลือกเพิ่มเติม & การเดินทางเข้าเมือง</h3>
+            <ul class="travel-bullets">
+              <li><strong>บินลงเชียงใหม่ (CNX):</strong> หากต้องการรอบบินที่หลากหลายกว่า สามารถบินลงสนามบินเชียงใหม่แล้วเช่ารถหรือนั่งรถโดยสารมาลำปางได้ (ประมาณ 1.5 ชม.)</li>
+              <li><strong>รถรับส่งจากสนามบินลำปาง:</strong> มีบริการแท็กซี่มิเตอร์ รถสองแถวสีเหลือง และเคาน์เตอร์รถเช่าภายในอาคารผู้โดยสาร</li>
+            </ul>
+          </div>
+        </div>
+      </article>
 
       <aside class="note">
-        <h2>หมายเหตุ</h2>
-        <p>ตารางเดินทางและบริการอาจเปลี่ยนแปลงได้ ควรตรวจสอบข้อมูลล่าสุดจากผู้ให้บริการก่อนทุกครั้ง</p>
+        <h2>ตรวจสอบตารางเวลาก่อนออกเดินทาง</h2>
+        <p>ตารางเวลาเดินรถไฟ เที่ยวรถโดยสาร และรอบเที่ยวบินอาจมีการปรับเปลี่ยนตามฤดูกาลหรือช่วงเทศกาล กรุณาตรวจสอบเวลาและราคาตั๋วล่าสุดกับผู้ให้บริการโดยตรงก่อนจองทุกครั้ง</p>
       </aside>
     </section>
   </main>

@@ -702,3 +702,163 @@ nav a[aria-current="page"] {
   color: var(--white);
 }
 
+/* === หน้าการเดินทาง (travel.html) === */
+.travel-quick-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.quick-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 16px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--green-dark);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.quick-pill:hover {
+  background: #edf1e9;
+  border-color: var(--green);
+}
+
+.travel-block {
+  margin-bottom: 44px;
+  scroll-margin-top: 24px;
+}
+
+.travel-block-header {
+  margin-bottom: 18px;
+}
+
+.travel-block-header h2 {
+  margin: 6px 0 8px;
+  color: var(--green-dark);
+  font-size: 1.7rem;
+}
+
+.travel-block-header p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.travel-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.travel-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--green);
+  border-radius: 14px;
+  padding: 22px;
+}
+
+.travel-card h3 {
+  margin: 0 0 10px;
+  color: var(--green-dark);
+  font-size: 1.2rem;
+}
+
+.travel-meta {
+  margin: 0 0 14px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.route-steps {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+.route-steps li {
+  margin-bottom: 6px;
+}
+
+.travel-bullets {
+  margin: 0 0 14px;
+  padding-left: 20px;
+  line-height: 1.7;
+}
+
+.travel-bullets li {
+  margin-bottom: 6px;
+}
+
+.travel-tip,
+.travel-subnote {
+  margin-top: 14px;
+  padding: 12px 14px;
+  background: #f8f6ef;
+  border-left: 3px solid var(--orange);
+  border-radius: 8px;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.travel-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 620px;
+  font-size: 0.95rem;
+}
+
+.travel-table th,
+.travel-table td {
+  padding: 12px 16px;
+  text-align: left;
+  border-bottom: 1px solid var(--line);
+}
+
+.travel-table thead th {
+  background: #edf1e9;
+  color: var(--green-dark);
+  font-weight: 700;
+}
+
+.travel-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.company-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.company-chip {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #edf1e9;
+  color: var(--green-dark);
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.travel-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 16px;
+}
+
