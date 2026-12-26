@@ -864,7 +864,14 @@ nav a[aria-current="page"] {
 
 /* === ปรับโฉมหน้าแรก (index.html) === */
 .home-hero {
-  background: linear-gradient(135deg, var(--green-dark) 0%, var(--green) 60%, #4b6b53 100%);
+  background:
+    linear-gradient(
+      135deg,
+      rgba(22, 42, 30, 0.86) 0%,
+      rgba(34, 62, 44, 0.72) 55%,
+      rgba(48, 78, 56, 0.62) 100%
+    ),
+    url("./images/hero-lampang.jpg") center / cover no-repeat;
   color: var(--white);
   padding: 64px 24px 56px;
   border-bottom: 4px solid var(--orange);
