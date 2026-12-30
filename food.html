@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="แนวทางชิมอาหารเหนือและเลือกซื้อของฝากจากลำปาง">
+  <meta name="description" content="รวมอาหารพื้นเมืองลำปาง ข้าวซอย แกงฮังเล ไส้อั่ว และของฝากขึ้นชื่ออย่างข้าวแต๋นน้ำแตงโม หมูยอ และชามตราไก่">
   <title>ลำปางบ้านเรา | อาหารและของฝาก</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -11,64 +11,97 @@
   <header class="site-header">
     <a class="brand" href="index.html">ลำปางบ้านเรา</a>
     <nav aria-label="เมนูหลัก">
-  <a href="index.html">หน้าแรก</a>
-  <a href="history.html">ประวัติจังหวัด</a>
-  <a href="districts.html">อำเภอในจังหวัด</a>
-  <a href="places.html">สถานที่เที่ยว</a>
-  <a href="culture.html">วัฒนธรรม</a>
-  <a href="food.html">อาหารและของฝาก</a>
-  <a href="travel.html">การเดินทาง</a>
-  <a href="agencies.html">หน่วยงานราชการ</a>
-</nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="history.html">ประวัติจังหวัด</a>
+      <a href="districts.html">อำเภอในจังหวัด</a>
+      <a href="places.html">สถานที่เที่ยว</a>
+      <a href="culture.html">วัฒนธรรม</a>
+      <a href="food.html" aria-current="page">อาหารและของฝาก</a>
+      <a href="travel.html">การเดินทาง</a>
+      <a href="agencies.html">หน่วยงานราชการ</a>
+    </nav>
   </header>
 
   <main>
     <section class="page-banner">
-      <p class="eyebrow">Local food &amp; crafts</p>
-      <h1>อาหารและของฝาก</h1>
-      <p>ลิ้มลองรสชาติอาหารเหนือ และเลือกของฝากที่สะท้อนฝีมือของคนในพื้นที่</p>
+      <p class="eyebrow">Local Food & Souvenirs</p>
+      <h1>อาหารพื้นเมืองและของฝากลำปาง</h1>
+      <p>ชวนลิ้มรสอาหารเหนือต้นตำรับเมืองเขลางค์ พร้อมลายแทงของฝากขึ้นชื่อ ทั้งข้าวแต๋นน้ำแตงโม หมูยอ ไส้อั่ว และเซรามิกชามตราไก่</p>
     </section>
 
     <section class="section">
+      <!-- ปุ่มกรองหมวดหมู่ -->
+      <div class="category-pills" id="foodCategoryPills" role="group" aria-label="กรองตามหมวดหมู่อาหารและของฝาก">
+        <button type="button" class="cat-pill active" data-category="all">✨ ทั้งหมด</button>
+        <button type="button" class="cat-pill" data-category="อาหารพื้นเมือง">🍜 อาหารพื้นเมือง</button>
+        <button type="button" class="cat-pill" data-category="ขนมและของกินฝาก">🍘 ขนมและของกินฝาก</button>
+        <button type="button" class="cat-pill" data-category="หัตถกรรมและของใช้">🐓 หัตถกรรมและของใช้</button>
+      </div>
+
+      <!-- ช่องค้นหา -->
+      <div class="filter-bar">
+        <input type="text" id="foodSearchInput" aria-label="ค้นหาอาหารหรือของฝาก"
+               placeholder="ค้นหาชื่อเมนูหรือของฝาก เช่น ข้าวแต๋น, ชามตราไก่, ไส้อั่ว, กาดทุ่งเกวียน...">
+      </div>
+
+      <p id="foodCount" class="result-count"></p>
+
+      <!-- กริดแสดงรายการ -->
+      <div id="foodGrid" class="places-grid"></div>
+    </section>
+
+    <!-- แหล่งรวมของฝากยอดนิยม -->
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">Shopping Spots</p>
+        <h2>พิกัดแหล่งซื้อของฝากยอดนิยม</h2>
+      </div>
+
       <div class="card-grid">
         <article class="card">
-          <div class="card-art art-food" aria-hidden="true">อาหารเหนือ</div>
           <div class="card-content">
-            <h2>ชิมอาหารเหนือ</h2>
-            <p>ลองมองหาเมนูอย่างข้าวซอย แกงฮังเล หรือน้ำพริกหนุ่ม ซึ่งพบได้ในร้านอาหารเหนือหลายแห่ง</p>
+            <h3>🛍️ ตลาดทุ่งเกวียน (กาดทุ่งเกวียน)</h3>
+            <p>ศูนย์รวมของฝากใหญ่ที่สุดของลำปาง ตั้งอยู่ริมทางหลวงหมายเลข 11 อ.ห้างฉัตร (ขาไปเชียงใหม่) มีครบทั้งไส้อั่วปิ้งสด แคบหมู น้ำพริกหนุ่ม ข้าวแต๋น และของป่าตามฤดูกาล</p>
+            <a class="agency-map-btn" href="https://www.google.com/maps/search/?api=1&query=ตลาดทุ่งเกวียน+ลำปาง" target="_blank" rel="noopener noreferrer">🗺️ เปิดแผนที่ Google Maps</a>
           </div>
         </article>
 
         <article class="card">
-          <div class="card-art art-ceramic" aria-hidden="true">เซรามิก</div>
           <div class="card-content">
-            <h2>เครื่องปั้นดินเผาและเซรามิก</h2>
-            <p>เลือกชมถ้วยชามและงานเซรามิกจากผู้ผลิตในท้องถิ่น สอบถามวิธีดูแลและการขนส่งก่อนซื้อ</p>
+            <h3>🏮 ถนนคนเดินกาดกองต้า</h3>
+            <p>ย่านเมืองเก่าริมแม่น้ำวัง เปิดเฉพาะเย็นวันเสาร์–อาทิตย์ เหมาะสำหรับเดินชิมอาหารพื้นเมือง ขนมโบราณ และเลือกซื้อของฝากงานคราฟต์ทำมือ</p>
+            <a class="agency-map-btn" href="https://www.google.com/maps/search/?api=1&query=กาดกองต้า+ลำปาง" target="_blank" rel="noopener noreferrer">🗺️ เปิดแผนที่ Google Maps</a>
           </div>
         </article>
 
         <article class="card">
-          <div class="card-art art-market" aria-hidden="true">ตลาดท้องถิ่น</div>
           <div class="card-content">
-            <h2>เดินตลาดท้องถิ่น</h2>
-            <p>ตลาดเป็นอีกทางเลือกในการพบสินค้าและอาหารตามฤดูกาล ควรตรวจสอบวันและเวลาเปิดตลาดก่อนเดินทาง</p>
+            <h3>🐓 ย่านโรงงานเซรามิก &amp; ตลาดอัศวิน</h3>
+            <p>สำหรับผู้ที่มองหาชามตราไก่และเครื่องปั้นดินเผา สามารถแวะชมและเลือกซื้อจากโรงงานเซรามิกในตัวเมือง ส่วนตอนเย็นที่ตลาดอัศวินมีร้านของกินและข้าวแต๋นเจ้าดังให้เลือกชิม</p>
+            <a class="agency-map-btn" href="https://www.google.com/maps/search/?api=1&query=พิพิธภัณฑ์เซรามิคธนบดี+ลำปาง" target="_blank" rel="noopener noreferrer">🗺️ เปิดแผนที่ Google Maps</a>
           </div>
         </article>
       </div>
     </section>
 
-    <section class="section note">
-      <h2>เคล็ดลับเลือกซื้อ</h2>
-      <ul>
-        <li>สอบถามส่วนประกอบของอาหาร หากมีข้อจำกัดด้านอาหารหรืออาการแพ้</li>
-        <li>เลือกซื้อจากผู้ผลิตที่ระบุแหล่งที่มาของสินค้าได้ชัดเจน</li>
-        <li>ตรวจสอบข้อกำหนดการนำอาหารหรือสินค้ากลับก่อนเดินทาง</li>
-      </ul>
+    <!-- เคล็ดลับการเลือกซื้อและเก็บรักษา -->
+    <section class="section">
+      <aside class="note">
+        <h2>เคล็ดลับการซื้อของฝากให้สดใหม่</h2>
+        <ul class="travel-bullets">
+          <li><strong>ไส้อั่วและหมูยอ:</strong> ควรซื้อในวันเดินทางกลับ หากเดินทางไกลควรขอแพ็กแบบสุญญากาศหรือใส่ถุงเก็บความเย็น</li>
+          <li><strong>ข้าวแต๋นและแคบหมู:</strong> ตรวจดูวันผลิตและปิดปากถุงให้สนิทหลังเปิดทาน เพื่อคงความกรอบและกลิ่นหอม</li>
+          <li><strong>เซรามิกและชามตราไก่:</strong> หากซื้อหลายชิ้น แนะนำให้ร้านห่อด้วยกระดาษหรือบับเบิลกันกระแทกให้เรียบร้อยก่อนขึ้นรถหรือโหลดสัมภาระ</li>
+        </ul>
+      </aside>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง</p>
+    <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง • ลำปางบ้านเรา</p>
   </footer>
+
+  <script src="food-data.js"></script>
+  <script src="food.js"></script>
 </body>
 </html>
