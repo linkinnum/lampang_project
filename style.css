@@ -1579,3 +1579,66 @@ nav a[aria-current="page"] {
     padding: 14px 16px;
   }
 }
+
+/* === หน้าวัฒนธรรมและประเพณี (culture.html) === */
+.culture-fest-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.fest-card {
+  display: flex;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.fest-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(31, 46, 36, 0.08);
+}
+
+.fest-month {
+  width: 95px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--green-dark), var(--green));
+  color: var(--white);
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 12px;
+}
+
+.fest-body {
+  padding: 18px 20px;
+}
+
+.fest-body h3 {
+  margin: 0 0 6px;
+  color: var(--green-dark);
+  font-size: 1.12rem;
+}
+
+.fest-body p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .fest-card {
+    flex-direction: column;
+  }
+
+  .fest-month {
+    width: 100%;
+    padding: 8px 14px;
+  }
+}
