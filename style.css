@@ -1475,3 +1475,107 @@ nav a[aria-current="page"] {
   background: linear-gradient(135deg, #355e4b, #58896f);
   color: var(--white);
 }
+
+/* === หน้าประวัติจังหวัด (history.html) === */
+.timeline-container {
+  position: relative;
+  max-width: 800px;
+  margin: 32px auto 0;
+  padding-left: 20px;
+}
+
+/* เส้นแนวตั้งสีเขียวด้านหลังไทม์ไลน์ */
+.timeline-container::before {
+  content: "";
+  position: absolute;
+  left: 39px;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  background-color: var(--line);
+}
+
+.timeline-item {
+  position: relative;
+  display: flex;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-badge {
+  flex-shrink: 0;
+  z-index: 1;
+  width: 90px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--orange);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 0.82rem;
+  border-radius: 8px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.08);
+}
+
+.timeline-content {
+  background-color: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  flex-grow: 1;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-2px);
+  border-color: var(--green);
+}
+
+.timeline-content h3 {
+  margin: 0 0 6px;
+  color: var(--green-dark);
+  font-size: 1.15rem;
+}
+
+.timeline-content p {
+  margin: 0;
+  font-size: 0.94rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .timeline-container::before {
+    left: 14px;
+  }
+  
+  .timeline-item {
+    flex-direction: column;
+    gap: 8px;
+    padding-left: 24px;
+  }
+
+  .timeline-container::before {
+    left: 14px;
+  }
+
+  .timeline-badge {
+    position: absolute;
+    left: -10px;
+    top: 0;
+    width: 80px;
+    height: 28px;
+    font-size: 0.76rem;
+  }
+
+  .timeline-content {
+    margin-top: 36px;
+    padding: 14px 16px;
+  }
+}
