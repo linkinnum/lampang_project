@@ -347,6 +347,214 @@ nav a[aria-current="page"] {
   }
 }
 
+/* === ปุ่มรายชื่อตำบลในการ์ดอำเภอ (districts.html -> subdistrict.html) === */
+.subdistrict-box {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--line);
+}
+
+.subdistrict-title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  margin-bottom: 8px;
+}
+
+.subdistrict-pills {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.subdistrict-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--green-dark);
+  background: #edf1e9;
+  border: 1px solid #d5e2d8;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.subdistrict-pill:hover {
+  background: var(--green);
+  color: var(--white);
+  border-color: var(--green);
+}
+
+.subdistrict-pill.is-match {
+  background: var(--orange);
+  color: var(--white);
+  border-color: var(--orange);
+}
+
+/* === หน้ารายละเอียดตำบลและหมู่บ้าน (subdistrict.html) === */
+.breadcrumb-nav {
+  margin-bottom: 12px;
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--orange);
+  text-decoration: none;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+  transform: translateX(-2px);
+}
+
+.subdistrict-summary-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--green);
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin-bottom: 28px;
+}
+
+.summary-badge {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: #edf1e9;
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.summary-info h2 {
+  margin: 0 0 4px;
+  color: var(--green-dark);
+  font-size: 1.4rem;
+}
+
+.summary-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.village-header-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.village-header-bar h3 {
+  margin: 0 0 4px;
+  color: var(--green-dark);
+  font-size: 1.2rem;
+}
+
+.village-search-box {
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 0.92rem;
+  color: var(--ink);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  min-width: 240px;
+}
+
+.village-search-box:focus {
+  outline: 2px solid var(--orange);
+  outline-offset: 2px;
+  border-color: var(--orange);
+}
+
+.village-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.village-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.village-card:hover {
+  border-color: var(--orange);
+  transform: translateY(-2px);
+}
+
+.village-no {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--orange);
+}
+
+.village-name {
+  font-size: 0.95rem;
+  color: var(--ink);
+}
+
+.subdistrict-extra-links {
+  background: #fdf8f2;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.subdistrict-extra-links p {
+  margin: 0;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.button-outline-green {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 8px;
+  border: 1px solid var(--green);
+  color: var(--green-dark);
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  background: var(--white);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.button-outline-green:hover {
+  background: var(--green);
+  color: var(--white);
+}
+
 .history-intro {
   max-width: 850px;
   padding-bottom: 20px;
@@ -1129,3 +1337,141 @@ nav a[aria-current="page"] {
   }
 }
 
+/* === หน้าสถานที่เที่ยว (places.html) === */
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.cat-pill {
+  padding: 8px 16px;
+  font-family: inherit;
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.cat-pill:hover {
+  border-color: var(--green);
+  background: #edf1e9;
+}
+
+.cat-pill.active {
+  background: var(--green);
+  color: var(--white);
+  border-color: var(--green);
+}
+
+.result-count {
+  margin: 0 0 18px;
+  font-size: 0.92rem;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.places-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 22px;
+}
+
+.place-card {
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.place-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(31, 46, 36, 0.08);
+}
+
+.place-card .card-art {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+.art-family {
+  background: linear-gradient(135deg, #c26d35, #e29d5b);
+  color: var(--white);
+}
+
+.place-card-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.place-top-meta {
+  margin-bottom: 8px;
+}
+
+.place-district-tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--green-dark);
+  background: #edf1e9;
+  padding: 3px 10px;
+  border-radius: 999px;
+}
+
+.place-card-body h2 {
+  margin: 0 0 8px;
+  font-size: 1.22rem;
+  color: var(--green-dark);
+}
+
+.place-desc {
+  margin: 0 0 14px;
+  font-size: 0.94rem;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+.place-info-box {
+  margin-top: auto;
+  padding: 12px 14px;
+  background: #f8f6ef;
+  border-radius: 10px;
+  border-left: 3px solid var(--orange);
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink);
+}
+
+.place-footer-actions {
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .places-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* === สีการ์ดหน้าอาหารและของฝาก (food.html) === */
+.art-food-local {
+  background: linear-gradient(135deg, #a64b2a, #d77a45);
+  color: var(--white);
+}
+
+.art-snack {
+  background: linear-gradient(135deg, #b87324, #e3a74f);
+  color: var(--white);
+}
+
+.art-craft {
+  background: linear-gradient(135deg, #355e4b, #58896f);
+  color: var(--white);
+}

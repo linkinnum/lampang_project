@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ตัวอย่างสถานที่ท่องเที่ยวในจังหวัดลำปาง">
+  <meta name="description" content="รวมสถานที่ท่องเที่ยวจังหวัดลำปาง วัดเก่าแก่ แหล่งธรรมชาติ ย่านเมืองเก่า พร้อมเวลาเปิด-ปิด และพิกัดแผนที่">
   <title>ลำปางบ้านเรา | สถานที่เที่ยว</title>
   <link rel="stylesheet" href="style.css">
 </head>
@@ -11,64 +11,94 @@
   <header class="site-header">
     <a class="brand" href="index.html">ลำปางบ้านเรา</a>
     <nav aria-label="เมนูหลัก">
-  <a href="index.html">หน้าแรก</a>
-  <a href="history.html">ประวัติจังหวัด</a>
-  <a href="districts.html">อำเภอในจังหวัด</a>
-  <a href="places.html">สถานที่เที่ยว</a>
-  <a href="culture.html">วัฒนธรรม</a>
-  <a href="food.html">อาหารและของฝาก</a>
-  <a href="travel.html">การเดินทาง</a>
-  <a href="agencies.html">หน่วยงานราชการ</a>
-</nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="history.html">ประวัติจังหวัด</a>
+      <a href="districts.html">อำเภอในจังหวัด</a>
+      <a href="places.html" aria-current="page">สถานที่เที่ยว</a>
+      <a href="culture.html">วัฒนธรรม</a>
+      <a href="food.html">อาหารและของฝาก</a>
+      <a href="travel.html">การเดินทาง</a>
+      <a href="agencies.html">หน่วยงานราชการ</a>
+    </nav>
   </header>
 
   <main>
     <section class="page-banner">
       <p class="eyebrow">Places to visit</p>
-      <h1>สถานที่ท่องเที่ยว</h1>
-      <p>จากวัดเก่าแก่ไปจนถึงแหล่งธรรมชาติ มีหลายมุมให้ค่อย ๆ สำรวจ</p>
+      <h1>สถานที่ท่องเที่ยวจังหวัดลำปาง</h1>
+      <p>คัดสรรพิกัดห้ามพลาดครบทุกสไตล์ ตั้งแต่วัดล้านนาโบราณ น้ำพุร้อนธรรมชาติ ย่านเมืองเก่าริมน้ำวัง ไปจนถึงแหล่งเรียนรู้สำหรับครอบครัว</p>
     </section>
 
     <section class="section">
-      <div class="card-grid">
-        <article class="card">
-          <div class="card-art art-temple" aria-hidden="true">วัดพระธาตุลำปางหลวง</div>
-          <div class="card-content">
-            <h2>วัดพระธาตุลำปางหลวง</h2>
-            <p>วัดสำคัญในอำเภอเกาะคา มีสถาปัตยกรรมล้านนาและองค์ประกอบทางศิลปกรรมที่ควรชมอย่างเคารพสถานที่</p>
-          </div>
+      <!-- แถบปุ่มกรองหมวดหมู่ -->
+      <div class="category-pills" id="categoryPills" role="group" aria-label="กรองตามหมวดหมู่สถานที่">
+        <button type="button" class="cat-pill active" data-category="all">✨ ทั้งหมด</button>
+        <button type="button" class="cat-pill" data-category="วัดและศาสนา">🛕 วัดและศาสนา</button>
+        <button type="button" class="cat-pill" data-category="ธรรมชาติ">🌿 ธรรมชาติ</button>
+        <button type="button" class="cat-pill" data-category="เมืองเก่าและวัฒนธรรม">🏘️ เมืองเก่าและวัฒนธรรม</button>
+        <button type="button" class="cat-pill" data-category="ครอบครัวและเรียนรู้">🐘 ครอบครัวและเรียนรู้</button>
+      </div>
+
+      <!-- ช่องกรองอำเภอและค้นหา -->
+      <div class="filter-bar">
+        <select id="placeDistrictSelect" aria-label="เลือกอำเภอ">
+          <option value="all">ทุกอำเภอ</option>
+        </select>
+        <input type="text" id="placeSearchInput" aria-label="ค้นหาสถานที่เที่ยว"
+               placeholder="ค้นหาชื่อสถานที่ เช่น พระธาตุ, แจ้ซ้อน, กาดกองต้า, ชามตราไก่...">
+      </div>
+
+      <!-- แสดงจำนวนผลลัพธ์ -->
+      <p id="placeCount" class="result-count"></p>
+
+      <!-- กริดแสดงการ์ดสถานที่เที่ยว -->
+      <div id="placesGrid" class="places-grid"></div>
+    </section>
+
+    <!-- แนะนำเส้นทางเที่ยว 2 วัน 1 คืน -->
+    <section class="section">
+      <div class="section-head">
+        <p class="eyebrow">Trip Idea</p>
+        <h2>ไอเดียจัดทริปเที่ยวลำปาง 2 วัน 1 คืน</h2>
+      </div>
+
+      <div class="travel-grid-2">
+        <article class="travel-card">
+          <h3>วันที่ 1: ไหว้พระคู่เมือง & เดินชิลย่านเมืองเก่า</h3>
+          <ol class="route-steps">
+            <li><strong>ช่วงเช้า:</strong> สักการะ <strong>วัดพระธาตุลำปางหลวง</strong> (อ.เกาะคา) ชมเงาพระธาตุกลับหัวและนั่งรถม้ารอบวัด</li>
+            <li><strong>ช่วงบ่าย:</strong> เข้าตัวเมืองแวะ <strong>พิพิธภัณฑ์เซรามิคธนบดี</strong> ลองเพ้นท์ชามตราไก่ และชมเรือนไม้โบราณ <strong>บ้านเสานัก</strong></li>
+            <li><strong>ช่วงเย็น:</strong> ถ่ายรูปแสงเย็นที่ <strong>สะพานรัษฎาภิเศก</strong> และเดินหาของกินพื้นเมืองที่ <strong>ถนนคนเดินกาดกองต้า</strong> (เสาร์–อาทิตย์)</li>
+          </ol>
         </article>
 
-        <article class="card">
-          <div class="card-art art-nature" aria-hidden="true">อุทยานแห่งชาติแจ้ซ้อน</div>
-          <div class="card-content">
-            <h2>อุทยานแห่งชาติแจ้ซ้อน</h2>
-            <p>แหล่งธรรมชาติที่มีทั้งน้ำตกและบ่อน้ำพุร้อน เหมาะกับการวางแผนเที่ยวโดยตรวจสอบข้อมูลการเข้าชมล่วงหน้า</p>
-          </div>
-        </article>
-
-        <article class="card">
-          <div class="card-art art-city" aria-hidden="true">ย่านเมืองเก่า</div>
-          <div class="card-content">
-            <h2>ย่านเมืองเก่าลำปาง</h2>
-            <p>เดินชมอาคารเก่าและบรรยากาศริมแม่น้ำวัง พร้อมสังเกตรายละเอียดของบ้านเรือนและวิถีชีวิตในเมือง</p>
-          </div>
+        <article class="travel-card">
+          <h3>วันที่ 2: สูดอากาศบริสุทธิ์ & เที่ยวธรรมชาติ</h3>
+          <ol class="route-steps">
+            <li><strong>ช่วงเช้า:</strong> เดินทางไป <strong>อุทยานแห่งชาติแจ้ซ้อน</strong> (อ.เมืองปาน) ต้มไข่ในบ่อน้ำพุร้อน แช่น้ำแร่ และเดินชมน้ำตก</li>
+            <li><strong>ช่วงบ่าย:</strong> แวะขึ้นชมวิวเจดีย์บนยอดเขาสุด Unseen ที่ <strong>วัดเฉลิมพระเกียรติฯ</strong> (อ.แจ้ห่ม) หรือเปลี่ยนบรรยากาศไป <strong>ศูนย์อนุรักษ์ช้างไทย</strong> (อ.ห้างฉัตร) ก่อนเดินทางกลับ</li>
+          </ol>
         </article>
       </div>
     </section>
 
-    <section class="section note">
-      <h2>วางแผนเที่ยวให้พร้อม</h2>
-      <ul>
-        <li>ตรวจสอบเวลาเปิด-ปิดและเงื่อนไขการเข้าชมจากแหล่งข้อมูลทางการ</li>
-        <li>เตรียมน้ำดื่มและอุปกรณ์ให้เหมาะกับสภาพอากาศ</li>
-        <li>ปฏิบัติตามป้ายแนะนำและช่วยกันรักษาความสะอาด</li>
-      </ul>
+    <section class="section">
+      <aside class="note">
+        <h2>วางแผนเที่ยวให้พร้อม</h2>
+        <ul class="travel-bullets">
+          <li>ตรวจสอบเวลาเปิด-ปิด ค่าเข้าชม และวันหยุดพิเศษจากเพจทางการของสถานที่อีกครั้งก่อนออกเดินทาง</li>
+          <li>สำหรับวัดสำคัญควรแต่งกายสุภาพ และสำหรับจุดชมวิวบนยอดเขาหรือน้ำตกควรสวมรองเท้าที่เดินสะดวก</li>
+          <li>ช่วยกันรักษาความสะอาดและเคารพกฎระเบียบของชุมชนและอุทยานแห่งชาติ</li>
+        </ul>
+      </aside>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง</p>
+    <p>เว็บไซต์ตัวอย่างแนะนำจังหวัดลำปาง • ลำปางบ้านเรา</p>
   </footer>
+
+  <script src="places-data.js"></script>
+  <script src="places.js"></script>
 </body>
 </html>
